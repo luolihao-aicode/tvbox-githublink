@@ -90,7 +90,7 @@ http://60.16.0.36:5757/hls/28/index.m3u8
 #EXTINF:-1 tvg-id="tianjin-satellite" tvg-name="天津卫视" group-title="地方频道",天津卫视
 http://60.16.0.36:5757/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="tibet-satellite" tvg-name="西藏卫视" group-title="地方频道",西藏卫视
-http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv
+http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="tw-cti-entertainment" tvg-name="中天娱乐台" group-title="台湾",中天娱乐台
 http://61.221.215.25:8800/hls/47/index.m3u8
 #EXTINF:-1 tvg-id="tw-ftv-news" tvg-name="民视新闻台" group-title="台湾",民视新闻台
