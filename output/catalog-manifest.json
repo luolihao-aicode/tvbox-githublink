@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "contentHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "channels": "catalog-versions/863affba89dbf0726b0b91dd9416fbb7d128ce73dfce9ca98f988e5882498d7e/channels.json",
-  "playlist": "catalog-versions/863affba89dbf0726b0b91dd9416fbb7d128ce73dfce9ca98f988e5882498d7e/all.m3u",
-  "previous": "catalog-versions/c25afd4b9eda21c6a80c038ec03edfd2a1b02c364c10d649f911aeb4a50384b5/channels.json",
+  "channels": "catalog-versions/8644a54485754693bad2f49189f43c37713312ff17f07e379d125488df90b86a/channels.json",
+  "playlist": "catalog-versions/8644a54485754693bad2f49189f43c37713312ff17f07e379d125488df90b86a/all.m3u",
+  "previous": "catalog-versions/863affba89dbf0726b0b91dd9416fbb7d128ce73dfce9ca98f988e5882498d7e/channels.json",
   "changes": {
     "added": [],
     "removed": [],

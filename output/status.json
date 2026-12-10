@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T04:10:14.564887+00:00",
+  "checked_at": "2026-12-10T08:23:04.031651+00:00",
   "measurement_notice": "延迟和速度由GitHub Actions 节点测得，不代表用户本地网络体验。",
   "channels": [
     {
@@ -11,11 +11,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4006754199999705,
+      "latency_seconds": 0.5068082900000945,
       "availability_percent": 90.0,
       "score": 92.41,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:34:29.892810+00:00"
+      "last_checked_at": "2026-12-10T08:47:33.181539+00:00"
     },
     {
       "channel_id": "beijing-satellite",
@@ -25,11 +25,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4272847249999927,
-      "availability_percent": 83.33,
-      "score": 88.74,
+      "latency_seconds": 0.4736864740000044,
+      "availability_percent": 86.67,
+      "score": 90.57,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:25:18.664112+00:00"
+      "last_checked_at": "2026-12-10T08:37:53.185232+00:00"
     },
     {
       "channel_id": "cctv-1",
@@ -37,13 +37,13 @@
       "category": "央视",
       "source_type": "community",
       "protocol": null,
-      "height": 720,
+      "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.08069214400001101,
+      "latency_seconds": 0.06466488699999218,
       "availability_percent": 100.0,
-      "score": 93.43,
+      "score": 93.41,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:17.212491+00:00"
+      "last_checked_at": "2026-12-10T08:44:30.117098+00:00"
     },
     {
       "channel_id": "cctv-10",
@@ -53,11 +53,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.37791219700000056,
+      "latency_seconds": 0.4901212959999839,
       "availability_percent": 100.0,
       "score": 98.28,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:34:29.133673+00:00"
+      "last_checked_at": "2026-12-10T08:47:32.994649+00:00"
     },
     {
       "channel_id": "cctv-11",
@@ -67,11 +67,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.07596804300004578,
+      "latency_seconds": 0.06732965100002275,
       "availability_percent": 100.0,
-      "score": 92.54,
+      "score": 92.53,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:33:53.300958+00:00"
+      "last_checked_at": "2026-12-10T08:46:54.166166+00:00"
     },
     {
       "channel_id": "cctv-12",
@@ -81,11 +81,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.07129501500000401,
+      "latency_seconds": 1.0639148589999934,
       "availability_percent": 100.0,
-      "score": 92.17,
+      "score": 92.15,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:18.046848+00:00"
+      "last_checked_at": "2026-12-10T08:34:41.711317+00:00"
     },
     {
       "channel_id": "cctv-13",
@@ -95,11 +95,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.46498757700000226,
+      "latency_seconds": 1.535952561000002,
       "availability_percent": 100.0,
-      "score": 98.37,
+      "score": 98.25,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:02.817501+00:00"
+      "last_checked_at": "2026-12-10T08:34:29.288899+00:00"
     },
     {
       "channel_id": "cctv-14",
@@ -109,11 +109,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.08084226000005401,
+      "latency_seconds": 0.06459750099998018,
       "availability_percent": 100.0,
-      "score": 95.39,
+      "score": 95.38,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:34:53.859769+00:00"
+      "last_checked_at": "2026-12-10T08:47:58.414452+00:00"
     },
     {
       "channel_id": "cctv-15",
@@ -123,25 +123,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.0644542160000583,
+      "latency_seconds": 0.06509194900002058,
       "availability_percent": 96.67,
-      "score": 93.51,
+      "score": 93.71,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:37:51.159553+00:00"
-    },
-    {
-      "channel_id": "cctv-16",
-      "name": "CCTV-16 奥林匹克",
-      "category": "央视",
-      "source_type": "community",
-      "protocol": null,
-      "height": 1080,
-      "video_codec": "h264",
-      "latency_seconds": 0.37065536699998347,
-      "availability_percent": 33.33,
-      "score": 61.73,
-      "status": "active",
-      "last_checked_at": "2026-12-09T04:29:53.758812+00:00"
+      "last_checked_at": "2026-12-10T08:50:52.843797+00:00"
     },
     {
       "channel_id": "cctv-17",
@@ -151,11 +137,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4645406239999943,
+      "latency_seconds": 0.5028257769999982,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:28:33.620709+00:00"
+      "last_checked_at": "2026-12-10T08:41:34.025688+00:00"
     },
     {
       "channel_id": "cctv-2",
@@ -165,11 +151,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.07333979899999576,
+      "latency_seconds": 0.06718902000000071,
       "availability_percent": 100.0,
-      "score": 91.78,
+      "score": 91.85,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:26:16.719612+00:00"
+      "last_checked_at": "2026-12-10T08:38:57.862907+00:00"
     },
     {
       "channel_id": "cctv-3",
@@ -179,11 +165,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4140627769999128,
+      "latency_seconds": 0.4945037960000036,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:35:17.008627+00:00"
+      "last_checked_at": "2026-12-10T08:48:18.591036+00:00"
     },
     {
       "channel_id": "cctv-4",
@@ -193,11 +179,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.396645374000002,
+      "latency_seconds": 0.4037340909999898,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:32.076467+00:00"
+      "last_checked_at": "2026-12-10T08:44:44.717150+00:00"
     },
     {
       "channel_id": "cctv-5",
@@ -207,11 +193,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.38534751000000256,
+      "latency_seconds": 0.482088406999992,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:28.616373+00:00"
+      "last_checked_at": "2026-12-10T08:34:52.779465+00:00"
     },
     {
       "channel_id": "cctv-5-plus",
@@ -221,11 +207,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4302743380000038,
+      "latency_seconds": 0.4316078220000179,
       "availability_percent": 96.67,
       "score": 96.57,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:26:15.882520+00:00"
+      "last_checked_at": "2026-12-10T08:38:54.134089+00:00"
     },
     {
       "channel_id": "cctv-6",
@@ -235,11 +221,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3758150520000072,
+      "latency_seconds": 0.3888083830000113,
       "availability_percent": 96.67,
       "score": 96.57,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:32.886381+00:00"
+      "last_checked_at": "2026-12-10T08:34:59.429347+00:00"
     },
     {
       "channel_id": "cctv-7",
@@ -249,11 +235,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.06863919899996063,
+      "latency_seconds": 0.06553375600003619,
       "availability_percent": 100.0,
       "score": 92.13,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:27:51.727114+00:00"
+      "last_checked_at": "2026-12-10T08:40:47.400082+00:00"
     },
     {
       "channel_id": "cctv-8",
@@ -263,11 +249,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3880274320000012,
+      "latency_seconds": 0.513121907999988,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:24:24.802949+00:00"
+      "last_checked_at": "2026-12-10T08:36:51.457008+00:00"
     },
     {
       "channel_id": "cctv-9",
@@ -277,11 +263,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3923171540000112,
+      "latency_seconds": 0.46945616099998233,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:28:41.215514+00:00"
+      "last_checked_at": "2026-12-10T08:41:41.493993+00:00"
     },
     {
       "channel_id": "chongqing-satellite",
@@ -291,11 +277,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4292556609999991,
+      "latency_seconds": 0.4888590470000054,
       "availability_percent": 100.0,
       "score": 98.15,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:09.199140+00:00"
+      "last_checked_at": "2026-12-10T08:34:30.483002+00:00"
     },
     {
       "channel_id": "dragon-satellite",
@@ -305,11 +291,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4250528739999595,
+      "latency_seconds": 0.49790581199999906,
       "availability_percent": 86.67,
-      "score": 90.57,
+      "score": 90.58,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:27:49.497814+00:00"
+      "last_checked_at": "2026-12-10T08:40:43.484672+00:00"
     },
     {
       "channel_id": "fujian-southeast-satellite",
@@ -319,11 +305,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.44278062000000773,
+      "latency_seconds": 0.5138985469999966,
       "availability_percent": 90.0,
       "score": 92.26,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:29:24.491097+00:00"
+      "last_checked_at": "2026-12-10T08:42:29.995225+00:00"
     },
     {
       "channel_id": "gansu-satellite",
@@ -333,11 +319,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.38707269600001837,
+      "latency_seconds": 0.4919234590000201,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:29.947640+00:00"
+      "last_checked_at": "2026-12-10T08:44:43.447375+00:00"
     },
     {
       "channel_id": "guangdong-satellite",
@@ -347,11 +333,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.1601457990000199,
+      "latency_seconds": 0.17292005699994206,
       "availability_percent": 100.0,
       "score": 95.2,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:37:51.583242+00:00"
+      "last_checked_at": "2026-12-10T08:50:53.138995+00:00"
     },
     {
       "channel_id": "guangxi-satellite",
@@ -361,11 +347,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.36892968300003304,
+      "latency_seconds": 0.47622391400000197,
       "availability_percent": 86.67,
       "score": 91.07,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:37:39.140269+00:00"
+      "last_checked_at": "2026-12-10T08:50:40.230822+00:00"
     },
     {
       "channel_id": "guizhou-satellite",
@@ -375,11 +361,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4087490819999857,
+      "latency_seconds": 0.49292130700001735,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:33:35.619816+00:00"
+      "last_checked_at": "2026-12-10T08:46:34.517286+00:00"
     },
     {
       "channel_id": "hainan-satellite",
@@ -389,11 +375,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.46484037500002273,
+      "latency_seconds": 1.2047623949999888,
       "availability_percent": 100.0,
-      "score": 98.28,
+      "score": 98.15,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:24:12.247817+00:00"
+      "last_checked_at": "2026-12-10T08:36:41.122017+00:00"
     },
     {
       "channel_id": "hebei-satellite",
@@ -403,11 +389,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.39784446900000603,
+      "latency_seconds": 0.5079660479999575,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:34:38.370890+00:00"
+      "last_checked_at": "2026-12-10T08:47:42.631446+00:00"
     },
     {
       "channel_id": "heilongjiang-satellite",
@@ -417,11 +403,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.44135780499999555,
+      "latency_seconds": 0.503508394999983,
       "availability_percent": 90.0,
       "score": 92.42,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:26:20.632915+00:00"
+      "last_checked_at": "2026-12-10T08:38:58.077666+00:00"
     },
     {
       "channel_id": "henan-satellite",
@@ -431,11 +417,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.457994192000001,
+      "latency_seconds": 0.4616041950000067,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:30:59.437731+00:00"
+      "last_checked_at": "2026-12-10T08:44:14.640599+00:00"
     },
     {
       "channel_id": "hk-phoenix-chinese",
@@ -445,11 +431,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 1.3627143889999616,
+      "latency_seconds": 1.3695268999999826,
       "availability_percent": 100.0,
       "score": 88.45,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:27:21.601114+00:00"
+      "last_checked_at": "2026-12-10T08:40:15.082944+00:00"
     },
     {
       "channel_id": "hk-phoenix-info",
@@ -459,11 +445,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 1.6559327350000217,
-      "availability_percent": 96.67,
-      "score": 85.0,
+      "latency_seconds": 2.107306983000001,
+      "availability_percent": 100.0,
+      "score": 86.78,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:26:14.026711+00:00"
+      "last_checked_at": "2026-12-10T08:38:46.679571+00:00"
     },
     {
       "channel_id": "hubei-satellite",
@@ -473,11 +459,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.37705899299999146,
+      "latency_seconds": 0.4982222639999918,
       "availability_percent": 100.0,
       "score": 97.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:29:28.797601+00:00"
+      "last_checked_at": "2026-12-10T08:42:33.497743+00:00"
     },
     {
       "channel_id": "hunan-satellite",
@@ -487,11 +473,11 @@
       "protocol": null,
       "height": 2160,
       "video_codec": "hevc",
-      "latency_seconds": 0.7835152110000081,
+      "latency_seconds": 0.8743808730000069,
       "availability_percent": 100.0,
       "score": 96.65,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:00.689460+00:00"
+      "last_checked_at": "2026-12-10T08:44:17.024544+00:00"
     },
     {
       "channel_id": "inner-mongolia-satellite",
@@ -501,11 +487,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.9465556449999895,
-      "availability_percent": 96.67,
-      "score": 93.75,
+      "latency_seconds": 0.6723068320000039,
+      "availability_percent": 100.0,
+      "score": 95.59,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:27:39.760696+00:00"
+      "last_checked_at": "2026-12-10T08:40:38.536659+00:00"
     },
     {
       "channel_id": "jiangxi-satellite",
@@ -515,11 +501,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3885213510000085,
+      "latency_seconds": 0.5103909399999793,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:36:02.239473+00:00"
+      "last_checked_at": "2026-12-10T08:48:58.301275+00:00"
     },
     {
       "channel_id": "jilin-satellite",
@@ -529,11 +515,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.38373491900000545,
+      "latency_seconds": 0.5056781560000161,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:26:34.850850+00:00"
+      "last_checked_at": "2026-12-10T08:39:11.861835+00:00"
     },
     {
       "channel_id": "liaoning-satellite",
@@ -543,25 +529,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3915093549999824,
+      "latency_seconds": 0.5089330560000178,
       "availability_percent": 100.0,
       "score": 97.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:25:40.166783+00:00"
-    },
-    {
-      "channel_id": "qinghai-satellite",
-      "name": "青海卫视",
-      "category": "地方频道",
-      "source_type": "community",
-      "protocol": null,
-      "height": 1080,
-      "video_codec": "h264",
-      "latency_seconds": 1.086684374000015,
-      "availability_percent": 30.0,
-      "score": 52.59,
-      "status": "active",
-      "last_checked_at": "2026-12-09T04:33:00.329850+00:00"
+      "last_checked_at": "2026-12-10T08:38:17.379116+00:00"
     },
     {
       "channel_id": "shaanxi-satellite",
@@ -571,11 +543,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 1.6795424590000039,
+      "latency_seconds": 1.9130277760000354,
       "availability_percent": 83.33,
-      "score": 80.48,
+      "score": 80.49,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:30:28.436090+00:00"
+      "last_checked_at": "2026-12-10T08:43:43.530194+00:00"
     },
     {
       "channel_id": "shandong-satellite",
@@ -585,11 +557,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3907067239999833,
+      "latency_seconds": 0.3911283510000203,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:35:49.171695+00:00"
+      "last_checked_at": "2026-12-10T08:48:48.176480+00:00"
     },
     {
       "channel_id": "sichuan-satellite",
@@ -599,11 +571,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.4064956830000028,
+      "latency_seconds": 0.49171069799999145,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:24:07.291219+00:00"
+      "last_checked_at": "2026-12-10T08:36:36.164664+00:00"
     },
     {
       "channel_id": "tianjin-satellite",
@@ -613,11 +585,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.3755380270000046,
+      "latency_seconds": 0.4962045210000383,
       "availability_percent": 100.0,
       "score": 98.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:58.663243+00:00"
+      "last_checked_at": "2026-12-10T08:45:17.369961+00:00"
     },
     {
       "channel_id": "tibet-satellite",
@@ -627,11 +599,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 1.4354201169999783,
-      "availability_percent": 50.0,
-      "score": 62.47,
+      "latency_seconds": 0.4679007070000125,
+      "availability_percent": 86.67,
+      "score": 90.78,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:29:29.467736+00:00"
+      "last_checked_at": "2026-12-10T08:48:38.525375+00:00"
     },
     {
       "channel_id": "tw-cti-entertainment",
@@ -641,11 +613,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.34353130600004533,
+      "latency_seconds": 0.34648412099988946,
       "availability_percent": 100.0,
       "score": 93.97,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:37:34.577047+00:00"
+      "last_checked_at": "2026-12-10T08:50:38.247713+00:00"
     },
     {
       "channel_id": "tw-ftv-news",
@@ -655,11 +627,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.22262194900000054,
+      "latency_seconds": 0.0905546529999981,
       "availability_percent": 100.0,
       "score": 95.4,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:21:54.438055+00:00"
+      "last_checked_at": "2026-12-10T08:34:15.637866+00:00"
     },
     {
       "channel_id": "tw-hakka",
@@ -669,11 +641,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.2219025219999935,
+      "latency_seconds": 0.1726256989999797,
       "availability_percent": 100.0,
       "score": 93.23,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:31:48.259749+00:00"
+      "last_checked_at": "2026-12-10T08:45:03.339272+00:00"
     },
     {
       "channel_id": "tw-indigenous",
@@ -683,11 +655,11 @@
       "protocol": null,
       "height": 720,
       "video_codec": "h264",
-      "latency_seconds": 0.33971663700003774,
-      "availability_percent": 93.33,
-      "score": 88.51,
+      "latency_seconds": 1.0835241170000245,
+      "availability_percent": 96.67,
+      "score": 90.3,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:38:35.260369+00:00"
+      "last_checked_at": "2026-12-10T08:51:35.594428+00:00"
     },
     {
       "channel_id": "tw-ttv-news",
@@ -697,11 +669,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.10210899599999834,
+      "latency_seconds": 0.08825853400000483,
       "availability_percent": 100.0,
       "score": 96.91,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:22:37.899403+00:00"
+      "last_checked_at": "2026-12-10T08:35:04.488642+00:00"
     },
     {
       "channel_id": "tw-tvbs-asia",
@@ -711,11 +683,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.10114757300000576,
+      "latency_seconds": 0.08685694099999353,
       "availability_percent": 100.0,
       "score": 96.91,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:23:21.086462+00:00"
+      "last_checked_at": "2026-12-10T08:35:51.215293+00:00"
     },
     {
       "channel_id": "xinjiang-satellite",
@@ -725,11 +697,25 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 0.574968044000002,
+      "latency_seconds": 0.6226415539999834,
       "availability_percent": 100.0,
-      "score": 86.68,
+      "score": 87.64,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:30:59.090611+00:00"
+      "last_checked_at": "2026-12-10T08:44:11.504825+00:00"
+    },
+    {
+      "channel_id": "yunnan-satellite",
+      "name": "云南卫视",
+      "category": "地方频道",
+      "source_type": "community",
+      "protocol": null,
+      "height": 1080,
+      "video_codec": "h264",
+      "latency_seconds": 0.48712055700002566,
+      "availability_percent": 83.33,
+      "score": 88.74,
+      "status": "active",
+      "last_checked_at": "2026-12-10T08:40:35.533122+00:00"
     },
     {
       "channel_id": "zhejiang-satellite",
@@ -739,11 +725,11 @@
       "protocol": null,
       "height": 1080,
       "video_codec": "h264",
-      "latency_seconds": 1.428042050000002,
+      "latency_seconds": 2.3223443480000014,
       "availability_percent": 100.0,
-      "score": 95.39,
+      "score": 95.16,
       "status": "active",
-      "last_checked_at": "2026-12-09T04:21:36.699028+00:00"
+      "last_checked_at": "2026-12-10T08:33:58.451057+00:00"
     }
   ]
 }
