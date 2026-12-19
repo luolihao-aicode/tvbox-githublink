@@ -1,26 +1,25 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T21:39:08.176503+00:00",
+  "checked_at": "2026-12-19T22:20:56.339869+00:00",
   "discovered_sources": 328,
   "matched_sources": 5374,
   "checked_sources": 5374,
-  "successful_sources": 256,
-  "published_channels": 52,
+  "successful_sources": 257,
+  "published_channels": 51,
   "android_catalog_channels": 0,
   "android_catalog_retained_previous": false,
   "android_catalog_notice": "仅显式授权且合格的源纳入目录；公开访问不代表授权。空目录需要补充真实授权记录。",
   "filter_reasons": {
-    "HTTP_TIMEOUT": 3722,
+    "HTTP_TIMEOUT": 3725,
     "HTTP_FAILED": 411,
-    "ENVIRONMENT_LIMITED": 739,
-    "MEDIA_TIMEOUT": 159,
-    "WAITING_SECOND_SUCCESS": 33,
-    "INSUFFICIENT_MEDIA_DURATION": 27,
+    "ENVIRONMENT_LIMITED": 741,
+    "MEDIA_TIMEOUT": 156,
     "NON_LIVE_PLAYLIST": 5,
     "HTML_RESPONSE": 35,
-    "NO_VIDEO_STREAM": 2,
-    "FFPROBE_FAILED": 17,
-    "PLACEHOLDER_STREAM": 14,
+    "WAITING_SECOND_SUCCESS": 34,
+    "INSUFFICIENT_MEDIA_DURATION": 22,
+    "FFPROBE_FAILED": 13,
+    "PLACEHOLDER_STREAM": 17,
     "INVALID_HLS": 12,
     "BELOW_HD_THRESHOLD": 6,
     "MANUAL_REJECTION": 2
@@ -127,15 +126,6 @@
     "Nei Monggol TV 2 Mongolian Culture Channel",
     "PTS 3"
   ],
-  "issues": [
-    {
-      "source_url": "https://api.github.com/search/code",
-      "code": "GITHUB_SEARCH_FAILED"
-    },
-    {
-      "source_url": "https://api.github.com/search/code",
-      "code": "GITHUB_SEARCH_FAILED"
-    }
-  ],
+  "issues": [],
   "message": "检测完成"
 }
